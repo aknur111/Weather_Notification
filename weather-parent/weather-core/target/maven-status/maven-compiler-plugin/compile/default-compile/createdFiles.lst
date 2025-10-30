@@ -1,0 +1,13 @@
+com/example/weather/core/observer/Observer.class
+com/example/weather/core/strategy/RealTimeSensorPollingStrategy.class
+com/example/weather/core/strategy/ManualInputStrategy.class
+com/example/weather/core/factory/UpdateStrategyFactory.class
+com/example/weather/core/strategy/UpdateStrategy.class
+com/example/weather/core/model/WeatherSnapshot.class
+com/example/weather/core/station/WeatherStation.class
+com/example/weather/core/model/WeatherDataBuilder.class
+com/example/weather/core/observer/Subject.class
+com/example/weather/core/decorator/LoggingStrategyDecorator.class
+com/example/weather/core/model/HourlyPoint.class
+com/example/weather/core/model/WeatherData.class
+com/example/weather/core/model/DailyPoint.class

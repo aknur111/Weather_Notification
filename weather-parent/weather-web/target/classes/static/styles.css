@@ -1,0 +1,131 @@
+/* ===== THEME (dark) ===== */
+:root{
+  --bg:#0b1021;
+  --bg2:#111a38;
+  --card:rgba(17,26,56,.65);
+  --text:#eaf0ff;
+  --muted:#a9b4d6;
+  --line:rgba(255,255,255,.10);
+  --chip:#1f2b52;
+  --accent:#80b3ff;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial;
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(128,179,255,.20), transparent 60%),
+    radial-gradient(900px 520px at 110% 10%, rgba(157,123,255,.16), transparent 60%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+}
+
+/* ===== TOP BAR ===== */
+.bar{
+  position:sticky; top:0; z-index:20;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:14px 20px;
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,0));
+  backdrop-filter:saturate(120%) blur(6px);
+}
+.brand .loc{font-weight:600; opacity:.9}
+.now{display:flex; align-items:center; gap:14px}
+.iconWrap{width:48px;height:48px; display:grid; place-items:center;
+  border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.04)}
+.big-emoji{font-size:28px; line-height:1}
+.temp{font-size:40px; font-weight:800; letter-spacing:.5px}
+.nowRight .chips{display:flex; gap:8px; flex-wrap:wrap}
+.cond,.hilo{
+  display:inline-flex; align-items:center; gap:6px;
+  padding:5px 9px; border-radius:999px;
+  background:var(--chip); border:1px solid var(--line); font-size:12.5px;
+}
+
+/* ===== LAYOUT ===== */
+.container{max-width:1100px; margin:22px auto; padding:0 16px; display:flex; flex-direction:column; gap:18px}
+.panel{
+  padding:14px 14px 16px; border-radius:14px;
+  background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+  border:1px solid var(--line);
+  box-shadow:0 10px 30px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.05);
+}
+h3{margin:0 0 10px; font-size:13px; letter-spacing:.08em; opacity:.9}
+
+/* ===== HIGHLIGHTS ===== */
+.kv{display:grid; gap:10px}
+.kv-flex{grid-template-columns:repeat(3, minmax(0,1fr))}
+@media (max-width:900px){ .kv-flex{grid-template-columns:repeat(2, minmax(0,1fr))} }
+@media (max-width:620px){ .kv-flex{grid-template-columns:1fr} }
+
+.kv>div{
+  display:flex; align-items:center; gap:10px;
+  padding:10px 12px; min-height:48px;
+  background:rgba(17,23,42,.75);
+  border:1px solid var(--line); border-radius:12px;
+}
+.kv>div strong{margin-left:auto; font-weight:800; font-size:15px}
+.kv-wide{grid-column:1/-1}
+
+.ico{width:22px; height:22px; display:grid; place-items:center; flex:0 0 22px}
+.ico svg{width:22px; height:22px; color:#cfe2ff}
+.notes{margin-top:10px; color:var(--muted); font-size:13px}
+
+/* ===== MAP ===== */
+.map{width:100%; border-radius:12px; overflow:hidden}
+#map{height:420px; border:1px solid var(--line)}
+@media (max-width:1000px){ #map{height:360px} }
+@media (max-width:640px){  #map{height:300px} }
+.leaflet-container{background:#0e1320}
+
+/* ===== HOURLY ===== */
+.hours{
+  display:grid; grid-auto-flow:column; grid-auto-columns:minmax(92px,1fr);
+  gap:10px; overflow:auto; padding-bottom:2px;
+}
+.hour{
+  padding:10px; border-radius:12px;
+  background:rgba(17,23,42,.75); border:1px solid var(--line);
+}
+.hour .muted{font-size:12px; color:var(--muted)}
+.hour .big{font-weight:800; font-size:18px; margin:4px 0}
+.hour .badge{display:flex; align-items:center; gap:6px}
+.hour .icon{font-size:16px}
+
+/* ===== 10-DAY ===== */
+.days{display:grid; gap:8px}
+.days .row{
+  display:grid; grid-template-columns:150px 1fr 140px; align-items:center;
+  gap:12px; padding:10px 12px; border-radius:12px;
+  background:rgba(17,23,42,.75); border:1px solid var(--line);
+}
+.days .row .icon{font-size:16px}
+.days .row strong{font-weight:800}
+
+/* ===== CHART ===== */
+#stat{width:100%; display:block; border-radius:12px; background:rgba(17,23,42,.55); border:1px solid var(--line)}
+
+/* ===== UTILS ===== */
+.btn{border:1px solid var(--line); background:var(--chip); color:var(--text);
+  border-radius:999px; padding:8px 14px; cursor:pointer}
+.muted{color:var(--muted)}
+.mt8{margin-top:8px}
+
+/* safety: не даём где-то вырасти огромным svg */
+svg{max-width:100%}
+
+
+.locbar{
+  display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;
+}
+.loc-input{
+  flex:1 1 260px;
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.05);
+  color:var(--text);
+  outline:none;
+}
+.loc-input::placeholder{ color:var(--muted) }

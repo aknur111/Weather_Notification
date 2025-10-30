@@ -1,0 +1,15 @@
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/decorator/LoggingStrategyDecorator.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/factory/UpdateStrategyFactory.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/model/DailyPoint.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/model/HourlyPoint.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/model/WeatherData.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/model/WeatherDataBuilder.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/model/WeatherSnapshot.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/observer/Observer.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/observer/PhoneAppObserver.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/observer/Subject.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/observer/WallDisplayObserver.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/station/WeatherStation.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/strategy/ManualInputStrategy.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/strategy/RealTimeSensorPollingStrategy.java
+/Users/salemkanaknur/IdeaProjects/SDP_Assignment6_7/weather-parent/weather-core/src/main/java/com/example/weather/core/strategy/UpdateStrategy.java

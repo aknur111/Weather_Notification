@@ -1,0 +1,7 @@
+{
+  "name": "Weather Station",
+  "short_name": "Weather",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": []
+}
